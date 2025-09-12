@@ -1,2 +1,2 @@
 today
-is tuesday
+is friday
